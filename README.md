@@ -1,10 +1,10 @@
 # Pantry & Co.
 
-A responsive React + Vite grocery-store prototype for the business-oriented website assignment.
+A responsive React + Vite grocery store prototype for the business oriented website assignment.
 
 ## Features
 - Home, Shop Groceries, The Recipe Box, About Us, Contact and Shopping Bag views
-- Recipe-to-cart bundles with sample ingredients
+- Recipe to cart bundles with sample ingredients
 - Recipe variation selector and serving-count control
 - Product category filters and search
 - Cart quantity editing and simulated checkout
