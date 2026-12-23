@@ -1,2 +1,2 @@
 # pantry and co
-A curated online grocery and recipe-to-cart experience.
+A curated online grocery and recipe to cart experience.
